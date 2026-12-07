@@ -1,5 +1,3 @@
-# Auto1C-Check-Bot
-Telegram-бот на Python для автоматической проверки обновлений 1С, сбора писем и генерации отчётов в Excel
 # 🧠 1С AutoUpdate & Mail Checker Bot
 
 Telegram-бот, который:
